@@ -36,7 +36,7 @@ Machine-learning regression on the California Housing dataset: leakage-safe scik
 
 <img src="https://raw.githubusercontent.com/BilalAhmad533/housing-price-prediction/main/figures/10_actual_vs_predicted_house_values_test_set.png" alt="Actual vs predicted house values" width="500">
 
-### [Landscape Connectivity Modelling](https://github.com/BilalAhmad533/connectivity_modling)
+### [Landscape Connectivity Modelling](https://github.com/BilalAhmad533/connectivity-modelling)
 Modelling movement between habitat patches with a resistance surface, least-cost path (ArcGIS Pro), circuit theory and network flow (Python).
 
-<img src="https://raw.githubusercontent.com/BilalAhmad533/connectivity_modling/main/maps/06_circuit_theory_current_density.png" alt="Circuit theory current density" width="600">
+<img src="https://raw.githubusercontent.com/BilalAhmad533/connectivity-modelling/main/maps/06_circuit_theory_current_density.png" alt="Circuit theory current density" width="600">
